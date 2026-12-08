@@ -101,7 +101,7 @@ window.INVITATION = {
     greeting: "Assalamu'alaikum Wr. Wb.",
     intro: "Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:",
     eventsIntro: "yang Insya Allah akan dilaksanakan pada:",
-    useAhad: true,                          // tulis "Ahad" untuk hari Minggu
+    useAhad: false,                         // tulis "Ahad" untuk hari Minggu
     verse: "“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”",
     verseSource: "QS. Ar-Rum: 21",
     closing: "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.",
